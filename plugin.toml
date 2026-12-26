@@ -1,0 +1,9 @@
+id = "local-model-presets"
+name = "Model Presets"
+version = "0.6.1"
+contract = "1.22"
+entry = "init.js"
+description = "Save and apply model and reasoning presets."
+
+[[stores]]
+name = "presets"
