@@ -1,5 +1,7 @@
 # Model Presets · v0.6.1
 
+English | [繁體中文](README.zh-TW.md)
+
 Switch models and reasoning levels in OpenCode Desktop with one keystroke. Group them by provider into five levels (Low, Medium, High, XHigh, Ultra), assign shortcuts, and switch without sending a prompt.
 
 ## Requirements
