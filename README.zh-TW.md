@@ -52,7 +52,7 @@ opencode plugin remove github:artemas-hsieh/model-presets
 <details>
 <summary>有使用 development-workflow Skill</summary>
 
-載入這個名稱的 Skill 後，派給子代理的模型如果不在你設定的等級裡，會自動換成設定過的，費用可能因此改變。Skill 本身不附在這裡。
+載入這個名稱的 Skill 後，已設定過的供應商，派給子代理的模型或推理強度如果不在清單裡，會自動換成清單內的，費用可能因此改變。Skill 本身不附在這裡。
 
 </details>
 
